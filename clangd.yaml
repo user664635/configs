@@ -12,6 +12,7 @@ Diagnostics:
     ]
     Remove: [
       bugprone-assignment-in-if-condition,
+      bugprone-easily-swappable-parameters,
       bugprone-narrowing-conversions,
       cppcoreguidelines-avoid-*,
       cppcoreguidelines-init-variables,
