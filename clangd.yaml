@@ -33,7 +33,7 @@ Diagnostics:
     ]
 
 CompileFlags:
-  Add: [-Wall, -Wextra, -Wshadow-all]
+  Add: [-Wall, -Wextra, -Wshadow-all, -Wno-c23-extensions]
 
 ---
 If:
