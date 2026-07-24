@@ -33,7 +33,7 @@ Diagnostics:
     ]
 
 CompileFlags:
-  Add: [-Wall, -Wextra, -Wshadow-all, -Wno-c23-extensions]
+  Add: [-Wall, -Wextra, -Wshadow-all, -Wno-c23-extensions, -Wno-shift-op-parentheses, -Wno-logical-op-parentheses]
 
 ---
 If:
