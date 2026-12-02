@@ -29,6 +29,7 @@ Diagnostics:
       readability-math-missing-parentheses,
       readability-named-parameter,
       readability-static-accessed-through-instance,
+      readability-trailing-comma,
       misc-non-private-member-variables-in-classes
     ]
 
